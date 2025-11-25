@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PesaCore</title>
+    <link rel="stylesheet" href="home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>PesaCore</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#" class="nav-link active">Dashboard</a>
+                <a href="#" class="nav-link">Transactions</a>
+                <a href="#" class="nav-link">Analytics</a>
+                <a href="#" class="nav-link">Settings</a>
+                <button id="logoutBtn" class="nav-btn">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+        <div class="container">
+            <div class="welcome-section">
+                <h1>Welcome back, <span id="userName">Kimberly</span>! 👋</h1>
+                <p>Here's your financial overview</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-info">
+                        <h3>Total Balance</h3>
+                        <div class="stat-amount">KES 487,850</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">📱</div>
+                    <div class="stat-info">
+                        <h3>M-Pesa Balance</h3>
+                        <div class="stat-amount">KES 112,350</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">🏦</div>
+                    <div class="stat-info">
+                        <h3>Bank Balance</h3>
+                        <div class="stat-amount">KES 3,105,500</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card accent">
+                    <div class="stat-icon">💸</div>
+                    <div class="stat-info">
+                        <h3>Monthly Fees</h3>
+                        <div class="stat-amount">KES 12287</div>
+                        <small>You could save KES 3120</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h3>Quick Actions</h3>
+                    <div class="quick-actions">
+                        <button class="action-btn">
+                            <span>📱</span>
+                            Top Up M-Pesa
+                        </button>
+                        <button class="action-btn">
+                            <span>🏦</span>
+                            Save to Bank
+                        </button>
+                        <button class="action-btn">
+                            <span>📊</span>
+                            View Report
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Recent Transactions</h3>
+                    <div class="transactions">
+                        <div class="transaction">
+                            <div class="transaction-info">
+                                <div class="transaction-title">M-Pesa Top Up</div>
+                                <div class="transaction-date">Today, 14:30</div>
+                            </div>
+                            <div class="transaction-amount debit">- KES 1,000</div>
+                        </div>
+                        <div class="transaction">
+                            <div class="transaction-info">
+                                <div class="transaction-title">KCB Transfer</div>
+                                <div class="transaction-date">Today, 09:15</div>
+                            </div>
+                            <div class="transaction-amount credit">+ KES 5,000</div>
+                        </div>
+                        <div class="transaction">
+                            <div class="transaction-info">
+                                <div class="transaction-title">Transfer Fee</div>
+                                <div class="transaction-date">Yesterday, 16:45</div>
+                            </div>
+                            <div class="transaction-amount debit">- KES 33</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Fee Savings Potential</h3>
+                <div class="savings-chart">
+                    <div class="chart-bar">
+                        <div class="bar-label">Current Fees</div>
+                        <div class="bar-container">
+                            <div class="bar current" style="width: 70%"></div>
+                        </div>
+                        <div class="bar-amount">KES 287</div>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="bar-label">Potential Savings</div>
+                        <div class="bar-container">
+                            <div class="bar potential" style="width: 30%"></div>
+                        </div>
+                        <div class="bar-amount">KES 120</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="validation.js"></script>
+</body>
+</html>

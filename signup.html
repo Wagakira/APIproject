@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - PesaCore</title>
+    <link rel="stylesheet" href="signup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <h1>Create Your PesaCore Account</h1>
+                <p>Start managing your bank and M-Pesa money together</p>
+            </div>
+            
+            <!-- Google Sign-In Button -->
+            <div class="social-signin">
+                <button id="googleSignIn" class="google-btn">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAxOCAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE2LjUxIDkuMjA0NTVWOS4wOTU0NUg5LjE4VjEwLjc3MjdIMTMuNDlDMTMuMTIgMTIuNjU0NSAxMS4zNzY0IDE0LjA0NTUgOS4xOCAxNC4wNDU1QzYuNTY3MjcgMTQuMDQ1NSA0LjQzNjM2IDExLjkxNDUgNC40MzYzNiA5LjMwMDkxQzQuNDM2MzYgNi42ODcyNyA2LjU2NzI3IDQuNTU2MzYgOS4xOCA0LjU1NjM2QzEwLjQyODEgNC41NTYzNiAxMS41NTA5IDUuMDM1NDUgMTIuNDA3MyA1Ljg3MzY0TDE0LjQzMTggMy44NDkxOEMxMy4wMTI3IDIuNTA3MjcgMTEuMTg1NSAxLjY3NjM2IDkuMTggMS42NzYzNkM1LjE3MTgyIDEuNjc2MzYgMS45MTgxOCA0LjkyOSAxLjkxODE4IDguOTM1NDVDMS45MTgxOCAxMi45NDE5IDUuMTcxODIgMTYuMTk1NSA5LjE4IDE2LjE5NTVDMTIuOTU0NSAxNi4xOTU1IDE2LjA2MTggMTMuNDUzMiAxNi4wNjE4IDkuOTQ3MjdDMTYuMDYxOCA5LjMxMjczIDE1Ljk4NzMgOC43MjcyNyAxNS44NSA4LjE3MTgyTDE2LjUxIDkuMjA0NTVaIiBmaWxsPSIjNDI4NUY0Ii8+Cjwvc3ZnPgo=" alt="Google">
+                    Sign up with Google
+                </button>
+            </div>
+            
+            <div class="divider">
+                <span>or continue with email</span>
+            </div>
+            
+            <form id="signupForm" class="auth-form">
+                <div class="form-group">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                    <span class="error-message" id="firstNameError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                    <span class="error-message" id="lastNameError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required minlength="6">
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender" required>
+                        <option value="">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                        <option value="prefer-not-to-say">Prefer not to say</option>
+                    </select>
+                    <span class="error-message" id="genderError"></span>
+                </div>
+                
+                <button type="submit" class="btn-primary">Create Account</button>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Already have an account? <a href="login.html">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="validation.js"></script>
+</body>
+</html>
